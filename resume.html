@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黃詣超 Andy Huang — 履歷</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm 10mm 13mm; }
+  :root {
+    --ink: #1d2330;
+    --muted: #5b6270;
+    --line: #d9dde4;
+    --accent: #e0702a;
+    --accent-bg: #fdf1e8;
+    --blue: #2f4f8f;
+    --blue-bd: #4a6aa8;
+    --blue-bg: #eef3fb;
+    --green: #2f7d45;
+    --green-bd: #3f8f55;
+    --green-bg: #eef7f0;
+    --gray-bd: #c9ced8;
+    --gray-bg: #fafbfd;
+    --tag-bg: #eaf0fa;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0 auto;
+    font-family: "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+    font-size: 9.2pt;
+    line-height: 1.5;
+    color: var(--ink);
+    background: #fff;
+  }
+  p { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+
+  /* Header */
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.5px solid var(--accent);
+    padding-bottom: 6px; margin-bottom: 7px;
+  }
+  header h1 { margin: 0; font-size: 23pt; line-height: 1.2; font-weight: 900; letter-spacing: 0.5px; }
+  header .role { color: var(--accent); font-weight: 700; font-size: 11pt; margin-top: 2px; }
+  .sep { color: #c3c7cf; font-weight: 400; padding: 0 3px; }
+  header .contact { text-align: right; color: var(--muted); font-size: 9.3pt; line-height: 1.5; }
+  .summary { font-size: 9.4pt; line-height: 1.55; }
+
+  /* Section headings */
+  h2 {
+    font-size: 11.5pt; font-weight: 700; margin: 10px 0 6px;
+    padding-bottom: 3px; border-bottom: 2px solid var(--ink);
+  }
+
+  /* Highlights */
+  .highlights { display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; row-gap: 3px; }
+  .highlights li { position: relative; padding-left: 12px; }
+  .highlights li::before {
+    content: ""; position: absolute; left: 0; top: 0.62em;
+    width: 6px; height: 6px; background: var(--accent);
+  }
+
+  /* Cards */
+  .card {
+    border: 1px solid var(--line); border-radius: 7px;
+    padding: 6px 11px 7px; margin-bottom: 6px; break-inside: avoid;
+  }
+  .card h3 { margin: 0 0 2px; font-size: 10.6pt; font-weight: 700; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tag {
+    font-size: 8.2pt; font-weight: 700; color: var(--blue);
+    background: var(--tag-bg); border-radius: 3px; padding: 0 6px; line-height: 1.6;
+  }
+  .tag.wip { color: var(--accent); background: var(--accent-bg); }
+
+  /* Flow */
+  .flow { display: flex; align-items: stretch; margin: 5px 0 1px; }
+  .node {
+    flex: 1 1 0; min-width: 0;
+    border: 1.3px solid var(--gray-bd); background: var(--gray-bg); border-radius: 5px;
+    padding: 3px 2px; text-align: center;
+    display: flex; flex-direction: column; justify-content: center;
+    white-space: nowrap;
+  }
+  .node b { font-size: 9.2pt; line-height: 1.3; }
+  .node span { font-size: 7.6pt; line-height: 1.3; color: var(--muted); }
+  .node.h { border-color: var(--accent); background: var(--accent-bg); }
+  .node.a { border-color: var(--blue-bd); background: var(--blue-bg); }
+  .node.g { border-color: var(--green-bd); background: var(--green-bg); }
+  .arrow { flex: 0 0 auto; align-self: center; color: #8a909c; font-size: 9pt; padding: 0 3px; }
+  .legend { font-size: 8pt; color: var(--muted); margin: 3px 0 5px 2px; display: flex; gap: 10px; }
+  .legend i { display: inline-block; width: 8px; height: 8px; border: 1.3px solid; border-radius: 2px; margin-right: 3px; vertical-align: -0.5px; }
+
+  /* Approval table */
+  table.gate { width: 100%; border-collapse: collapse; font-size: 8.8pt; line-height: 1.5; }
+  table.gate th, table.gate td { border: 1px solid var(--line); padding: 3px 6px; vertical-align: top; text-align: left; }
+  table.gate th { background: #f3f5f9; font-weight: 700; }
+  table.gate td:first-child { width: 23%; }
+  table.gate td:nth-child(2) { width: 29%; }
+
+  /* Two-column cards (page 2) */
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 6px; }
+  .newpage { break-before: page; }
+  .pair .card { margin-bottom: 0; padding: 8px 11px 10px; }
+  .pair h3 { margin-bottom: 3px; }
+  .dots li { position: relative; padding-left: 14px; }
+  .dots li::before {
+    content: ""; position: absolute; left: 3px; top: 0.62em;
+    width: 4.5px; height: 4.5px; border-radius: 50%; background: var(--ink);
+  }
+
+  /* Experience */
+  .job { display: grid; grid-template-columns: 105px 1fr; margin-bottom: 6px; }
+  .job .date { color: var(--muted); font-size: 8.6pt; padding-top: 2px; }
+  .job .title { font-weight: 700; font-size: 10.4pt; }
+  .job .co { color: var(--muted); font-size: 8.8pt; font-weight: 400; }
+  .job .co::before { content: "｜"; color: #c3c7cf; }
+
+  /* Skills */
+  table.skills { width: 100%; border-collapse: collapse; font-size: 8.9pt; line-height: 1.5; }
+  table.skills td { border: 1px solid var(--line); padding: 3px 6px; vertical-align: top; }
+  table.skills td:first-child { width: 115px; font-weight: 700; background: #f3f5f9; }
+
+  .bottom { display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; }
+  .bottom .edu-sub { color: var(--muted); }
+
+  /* Screen / mobile */
+  @media screen { body { max-width: 210mm; padding: 12mm 13mm; } }
+  @media screen and (max-width: 680px) {
+    body { padding: 18px 16px; font-size: 14px; }
+    header { flex-direction: column; align-items: flex-start; gap: 6px; }
+    header .contact { text-align: left; overflow-wrap: anywhere; }
+    .summary { font-size: 14px; }
+    .highlights, .pair, .bottom, .job { grid-template-columns: 1fr; }
+    .flow { flex-direction: column; }
+    .node { flex: none; white-space: normal; padding: 5px; }
+    .arrow { transform: rotate(90deg); padding: 0; }
+    table.gate, table.skills { font-size: 13px; }
+    table.skills td:first-child { width: 88px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>黃詣超</h1>
+    <div class="role">AI Agent 工程師<span class="sep">｜</span>AI 導入工程師（FDE）<span class="sep">｜</span>資深軟體工程師</div>
+  </div>
+  <div class="contact">
+    新北市<span class="sep">｜</span>可遠端<br>
+    mmn0204520@gmail.com<br>
+    <a href="https://github.com/AndyHuang1984/ai-agent-portfolio" style="color:inherit;text-decoration:none">github.com/AndyHuang1984/ai-agent-portfolio</a>
+  </div>
+</header>
+
+<p class="summary">十幾年 App 開發背景。2025 年起把 AI 寫程式用進工作與個人專案，2026 年專注 AI Agent 與 MCP。擅長把模糊的需求拆成 AI 做得完、驗得了的工作，並定義哪些事 AI 可以自己做、哪些一定要人點頭。目前帶著三個不同公司的 AI Agent，持續做影片、遊戲和手機 App。</p>
+
+<h2>技術亮點</h2>
+<ul class="highlights">
+  <li>規劃 Claude、Codex、Gemini 三種 Agent 的分工：依各自強項分配工作，寫的人和審的人分開，最後由人驗收。</li>
+  <li>把「哪些事要人決定」做成系統裡的關卡，不只寫在提示詞裡：花錢、對外公開、刪除資料都要人同意。</li>
+  <li>規劃本機 GPU 影音產線：生圖、生片、配音、後製都在單張 RTX 5090 上排隊執行，失敗會停下並通知。</li>
+  <li>主導 SketchUp MCP Server 從 0 到 1（Python FastMCP＋Ruby Extension），讓 Claude Code 直接操作設計軟體。</li>
+  <li>主導 AI 語音助理 Android App：用說的就能問進度、交辦工作，三個 3D 角色會對嘴回答。</li>
+  <li>多人遊戲採伺服器權威架構（Cloudflare Workers＋Durable Objects），位置與傷害都由伺服器計算。</li>
+</ul>
+
+<h2>代表作（個人工作室 Andi Studio）</h2>
+<p class="summary" style="margin-bottom:5px">本人負責方向、規格、架構決策、分工與驗收；程式與素材主要由 AI Agent 產出。</p>
+
+<section class="card">
+  <h3>① 多 Agent 協作系統 <span class="tag">Claude Code × Codex × Gemini × 開源工單系統</span></h3>
+  <p>三個不同公司的 AI Agent 像一個小團隊一起工作：人說出目標，Agent 拆成小工作、分頭執行、互相審查，完成後交給人驗收。每件工作都有負責人、完成標準和紀錄，中斷後也接得回來。目前每天用它推進影片、遊戲、App 與研究。</p>
+  <div class="flow"><div class="node h"><b>人</b><span>說目標、做決定</span></div><div class="arrow">→</div><div class="node a"><b>規劃</b><span>拆工作、定標準</span></div><div class="arrow">→</div><div class="node a"><b>執行</b><span>依強項分工<br>平行處理</span></div><div class="arrow">→</div><div class="node g"><b>自動檢查</b><span>不合格就退回</span></div><div class="arrow">→</div><div class="node a"><b>交叉審查</b><span>換另一種模型審</span></div><div class="arrow">→</div><div class="node h"><b>人驗收</b><span>公開、花錢<br>由人決定</span></div></div>
+  <div class="legend">
+    <span><i style="border-color:var(--accent)"></i>人</span>
+    <span><i style="border-color:var(--blue-bd)"></i>AI Agent</span>
+    <span><i style="border-color:var(--green-bd)"></i>自動檢查</span>
+  </div>
+  <table class="gate">
+    <tr><th>AI 自己做</th><th>一定要人同意</th><th>帶來的好處</th></tr>
+    <tr>
+      <td>拆工作、寫程式、研究、互相審查、本機部署</td>
+      <td>花錢、簽約、刪除重要資料、第一次對外公開、法規判斷</td>
+      <td>人只處理需要判斷的事；不同模型互審，減少同一種模型看不到自己錯誤的情況</td>
+    </tr>
+  </table>
+</section>
+
+<section class="card">
+  <h3>② AI 影音產線與兩個 YouTube 頻道 <span class="tag">ComfyUI · VoxCPM2 · Remotion · ffmpeg · RTX 5090</span></h3>
+  <p>中文頻道介紹台灣與大陸的美食和生活，由 AI 主持人對嘴講解；英文頻道讓三個 AI 玩遊戲、邊玩邊鬥嘴。兩個頻道都已公開並持續更新，長片與短影音並行。上片前要查證事實與素材授權，並把整支片看過、聽過；影片依平台規定標示 AI 內容。AI 短劇仍在試做。</p>
+  <div class="flow"><div class="node "><b>選題查證</b><span>來源、授權</span></div><div class="arrow">→</div><div class="node "><b>腳本分鏡</b><span>長片＋短影音</span></div><div class="arrow">→</div><div class="node a"><b>生圖／生片</b><span>角色一致、對嘴</span></div><div class="arrow">→</div><div class="node a"><b>配音</b><span>本機 TTS</span></div><div class="arrow">→</div><div class="node "><b>後製</b><span>字幕、封面</span></div><div class="arrow">→</div><div class="node g"><b>驗片</b><span>程式掃描＋<br>整支看聽</span></div><div class="arrow">→</div><div class="node h"><b>公開</b><span>成效回頭<br>改下一支</span></div></div>
+</section>
+
+<section class="card">
+  <h3>③ 網頁遊戲 <span class="tag">Three.js · Phaser · Cloudflare</span></h3>
+  <ul class="dots">
+    <li><b>Loot Drift 搶寶車（已公開，免費）</b>：3D 街機賽車，打開瀏覽器就能玩，一局約兩分鐘。另外讓三個 AI 各寫一份開車策略比賽五局，過程做成實況影片。</li>
+    <li><b>四人合作動作遊戲（開發中，未公開）</b>：先寫遊戲企劃、里程碑和驗收項目，再拆給 Agent；伺服器權威架構防作弊，美術在本機批次產出。</li>
+  </ul>
+</section>
+
+<section class="card newpage">
+  <h3>④ AI 語音助理 Android App <span class="tag wip">自用測試中</span><span class="tag">Kotlin · Three.js · Whisper</span></h3>
+  <p>在外面用手機就能和 AI 團隊說話：問進度、看額度、打字交辦。三個 3D 角色會對嘴回答，語音辨識在自己的主機上執行。敏感操作採用手機指紋保護的金鑰簽章，讓主機確認是本人；這部分還在測試，尚未正式啟用。</p>
+  <div class="flow"><div class="node h"><b>說話／打字</b><span>Android App</span></div><div class="arrow">→</div><div class="node g"><b>語音辨識</b><span>本機 Whisper</span></div><div class="arrow">→</div><div class="node a"><b>Agent 回答</b><span>查進度、接交辦</span></div><div class="arrow">→</div><div class="node "><b>3D 角色</b><span>對嘴、語音</span></div><div class="arrow">→</div><div class="node g"><b>本人確認</b><span>指紋簽章（測試中）</span></div></div>
+</section>
+
+<div class="pair">
+  <section class="card">
+    <h3>SketchUp MCP Server（真建築科技）</h3>
+    <ul class="dots">
+      <li>主導從 0 到 1：Python FastMCP＋SketchUp Ruby Extension 雙端架構，以 JSON-RPC 串接。</li>
+      <li>讓 Claude Code 直接做模型檢查、資產整理、批次匯出與報告；已進團隊試用。</li>
+      <li>與 PM、建模師界定自動化範圍與人工驗收節點。</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>AI 小說／漫畫內容平台（已結束營運）</h3>
+    <ul class="dots">
+      <li>每天自動續寫，評分與內容過濾通過才上架；營運期間累積 278 本書、7,713 章。</li>
+      <li>長篇不跑掉：每本維護角色設定、伏筆清單與前情摘要。</li>
+      <li>Next.js＋Cloudflare 網站，由 Firebase 完整搬遷；Flutter 閱讀 App（登入、訂閱、廣告解鎖）。</li>
+    </ul>
+  </section>
+</div>
+
+<h2>工作經歷</h2>
+<div class="job">
+  <div class="date">2026/07–至今</div>
+  <div>
+    <div class="title">AI Agent 工程師 <span class="co">Andi Studio（個人工作室）</span></div>
+    <ul class="dots">
+      <li>帶 Claude、Codex、Gemini 三種 AI Agent 分工做產品：自己定方向、規格、架構與驗收標準，寫的和審的用不同模型。</li>
+      <li>建立本機影音產線並經營兩個 YouTube 頻道：從查證、生圖生片、配音、後製到上片前驗片。</li>
+      <li>推出免費網頁 3D 賽車遊戲 Loot Drift 搶寶車；四人合作動作遊戲開發中（伺服器權威架構）。</li>
+      <li>開發 AI 語音助理 Android App：語音問進度、交辦工作，3D 角色對嘴回答（自用測試中）。</li>
+    </ul>
+  </div>
+</div>
+<div class="job">
+  <div class="date">2025/12–2026/06</div>
+  <div>
+    <div class="title">資深軟體工程師 <span class="co">真建築科技</span></div>
+    <ul class="dots">
+      <li>SketchUp MCP Server 從 0 到 1；家具資產批次匯出、Room Layout Checker（尺寸與擺放檢查，產報告給人驗收）。</li>
+      <li>整合 SketchUp、Blender 3D 資產流程；開發 360 拍攝 App（室內照片拼接全景）；規劃 Claude Code／Codex 的開發、測試與審查分工。</li>
+    </ul>
+  </div>
+</div>
+<div class="job">
+  <div class="date">2025/10 以前</div>
+  <div>
+    <div class="title">App 開發工程師 <span class="co">十幾年 Android／Unity 產品開發</span></div>
+    <ul class="dots">
+      <li>原生 App 從 0 到 1、直播推流與特效 SDK 整合、Clean Architecture 重構、Jetpack Compose 與 Flow 遷移（Kotlin／Java／C#）。</li>
+    </ul>
+  </div>
+</div>
+
+<h2>技能</h2>
+<table class="skills">
+  <tr><td>AI／Agent</td><td>Claude Code、Codex CLI、Gemini（Antigravity）、MCP／FastMCP、Function Calling、多 Agent 分工與審查流程、RAG、Prompt Engineering</td></tr>
+  <tr><td>生成式影音</td><td>ComfyUI、本機 LLM（Ollama）、VoxCPM2 TTS、Whisper STT、Remotion、ffmpeg</td></tr>
+  <tr><td>語言／框架</td><td>Python、TypeScript、Kotlin、Java、C#、Dart；Android、Jetpack Compose、Flutter、Unity、Phaser、Three.js、Next.js</td></tr>
+  <tr><td>系統／基礎設施</td><td>Linux、Docker、Git、Cloudflare Workers／Durable Objects、Tailscale、RESTful API、WebSocket、JSON-RPC、systemd</td></tr>
+  <tr><td>3D／設計</td><td>SketchUp Ruby Extension、Blender、Figma</td></tr>
+</table>
+
+<div class="bottom">
+  <div>
+    <h2>學歷與證照</h2>
+    <div><b>大仁科技大學</b> 資訊工程系（四技）<span class="sep">｜</span><span class="edu-sub">2006–2010</span></div>
+    <div class="edu-sub">勞動部 丙級電腦硬體裝修技術士</div>
+  </div>
+  <div>
+    <h2>語言</h2>
+    <div>中文、台語：精通<span class="sep">｜</span>英文：略懂，搭配工具閱讀技術文件</div>
+  </div>
+</div>
+
+<p style="margin-top:10px;font-size:8pt;color:#6b7280;text-align:center">Updated 2026-12-29</p>
+
+</body>
+</html>
