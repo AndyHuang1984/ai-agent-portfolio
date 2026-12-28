@@ -19,7 +19,7 @@ I have more than ten years of app development behind me. I brought AI coding int
 
 ---
 
-## Featured Work (Andi Studio — my independent studio)
+## Featured Work (my independent studio)
 
 I own direction, specs, architecture decisions, division of work, and acceptance; code and assets are mostly produced by AI agents.
 
@@ -143,7 +143,7 @@ flowchart LR
 
 | Period | Title | Company | Highlights |
 |---|---|---|---|
-| 2026/07 – present | AI Agent Engineer | Andi Studio (independent studio) | Leads Claude, Codex, and Gemini agents to build products: sets direction, specs, architecture, and acceptance criteria; different models write and review<br>Built a local video pipeline and runs two YouTube channels, covering fact checks, image/video generation, voice, post-production, and pre-release checks<br>Released Loot Drift, a free 3D browser racing game; a four-player co-op action game is in development (server-authoritative)<br>Building an AI voice assistant Android app: ask for progress or hand over work by voice, answered by lip-synced 3D characters (in personal testing) |
+| 2026/07 – present | AI Agent Engineer | Independent studio (self-employed) | Leads Claude, Codex, and Gemini agents to build products: sets direction, specs, architecture, and acceptance criteria; different models write and review<br>Built a local video pipeline and runs two YouTube channels, covering fact checks, image/video generation, voice, post-production, and pre-release checks<br>Released Loot Drift, a free 3D browser racing game; a four-player co-op action game is in development (server-authoritative)<br>Building an AI voice assistant Android app: ask for progress or hand over work by voice, answered by lip-synced 3D characters (in personal testing) |
 | 2025/12 – 2026/06 | Senior Software Engineer | 真建築科技 | SketchUp MCP Server from 0 to 1; batch export of furniture assets; Room Layout Checker (size and placement checks, with a report for human acceptance)<br>SketchUp/Blender 3D asset workflow; 360° capture app (stitches indoor photos into panoramas); planned the Claude Code / Codex split for development, testing, and review |
 | Before 2025/10 | App Developer | 10+ years of Android / Unity product development | Native apps from 0 to 1, live-streaming and effects SDK integration, Clean Architecture refactoring, migration to Jetpack Compose and Flow (Kotlin / Java / C#) |
 
